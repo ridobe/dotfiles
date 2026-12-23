@@ -1,3 +1,4 @@
 #!/bin/bash
 #.sh file for rsync backups to backup drive.
-rsync -a -e --delete --info=progress2  --exclude-from=$HOME/dotfiles/bin/rsync-exclude /home/ridobe/ /run/media/ridobe/linuxbackups/rsync-arch/home
+rsync -aAXHc --delete --info=progress2 --exclude-from="$HOME/dotfiles/bin/rsync-exclude" /home/ridobe/ /run/media/ridobe/linuxbackups/rsync-arch/home/
+

@@ -25,7 +25,7 @@ alias copybz='sudo cp -v arch/x86_64/boot/bzImage /boot/vmlinuz-ridobe-seiei && 
 alias cpio='sudo mkinitcpio -p /etc/mkinitcpio.d/ridobe-seiei.preset'
 alias menuconfig='make CC=clang LLVM=1 menuconfig'
 alias oldconfig='make CC=clang LLVM=1 oldconfig'
-alias localconfig='make LSMOD=$HOME/.config/modprobed.db CC=clang LLVM=1 localmodconfig'
+alias localconfig='make LSMOD=$HOME/.local/share/modprobed-db/modprobed.db CC=clang LLVM=1 localmodconfig'
 #only used for dotfiles repo
 alias gitpush='git status && git add . && git commit -m "updated/committed via script" && git push'
 alias bore='cat /proc/sys/kernel/sched_bore'
